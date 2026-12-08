@@ -1,0 +1,462 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "category": "Conversational",
+      "patterns": [
+        "Hi",
+        "Hello",
+        "Hey",
+        "Hey there",
+        "Hi there",
+        "Hello chatbot",
+        "Good morning",
+        "Good afternoon",
+        "Good evening",
+        "Greetings",
+        "Howdy",
+        "Is anyone there?",
+        "Hello, how are you?",
+        "Hey, nice to meet you",
+        "Hi, how is it going?",
+        "Good morning assistant",
+        "Hello bot",
+        "Hi assistant",
+        "Hey buddy",
+        "Good day",
+        "Hello there",
+        "Namaste"
+      ],
+      "responses": [
+        "Hello! Welcome to AI Intelligent Chatbot. How can I help you today?",
+        "Hi there! I am your NLP and Machine Learning assistant. What would you like to learn about today?",
+        "Greetings! Ask me anything about Artificial Intelligence, Machine Learning, Python, or college academics."
+      ]
+    },
+    {
+      "tag": "introduction",
+      "category": "Conversational",
+      "patterns": [
+        "Who are you?",
+        "What are you?",
+        "Tell me about yourself",
+        "Introduce yourself",
+        "What is your name?",
+        "What can you do?",
+        "How do you work?",
+        "What are your capabilities?",
+        "Help me understand what you do",
+        "Are you a human or a bot?",
+        "Explain your purpose",
+        "What topics can you answer?",
+        "How were you built?",
+        "What kind of chatbot are you?",
+        "Can you introduce yourself?",
+        "Tell me what you can help with",
+        "Who created this chatbot?",
+        "What is this project about?",
+        "Explain how this chatbot works",
+        "Introduce the AI assistant",
+        "What are your features?"
+      ],
+      "responses": [
+        "I am the AI Intelligent Chatbot, a B.Tech CSE (AIML) academic project built using NLTK text preprocessing, TF-IDF vectorization, and a Logistic Regression intent classifier.",
+        "I am an NLP-powered intelligent assistant designed to classify user intents and answer questions on AI, Machine Learning, Deep Learning, Python, and college information."
+      ]
+    },
+    {
+      "tag": "artificial_intelligence",
+      "category": "AI & Technical",
+      "patterns": [
+        "What is AI?",
+        "What is Artificial Intelligence?",
+        "Define Artificial Intelligence",
+        "Explain AI in simple words",
+        "Tell me about Artificial Intelligence",
+        "How does Artificial Intelligence work?",
+        "What are the applications of AI?",
+        "Give examples of AI",
+        "Why is Artificial Intelligence important?",
+        "What are the types of AI?",
+        "Meaning of AI",
+        "Artificial Intelligence overview",
+        "Can you explain AI?",
+        "Where is AI used in real life?",
+        "Branches of Artificial Intelligence",
+        "Explain narrow AI and general AI",
+        "What does Artificial Intelligence mean?",
+        "Advantages of Artificial Intelligence",
+        "History and concept of AI",
+        "Tell me real world AI examples",
+        "How is AI changing the world?"
+      ],
+      "responses": [
+        "Artificial Intelligence is a branch of computer science that enables machines to perform tasks that normally require human intelligence.",
+        "Artificial Intelligence (AI) involves building smart systems capable of reasoning, learning, perception, problem-solving, and natural language understanding. Real-world uses include virtual assistants, autonomous vehicles, medical diagnosis, and recommendation systems."
+      ]
+    },
+    {
+      "tag": "machine_learning",
+      "category": "AI & Technical",
+      "patterns": [
+        "What is Machine Learning?",
+        "What is ML?",
+        "Define Machine Learning",
+        "Explain Machine Learning",
+        "Tell me about Machine Learning",
+        "How does Machine Learning work?",
+        "Types of Machine Learning",
+        "Supervised vs unsupervised learning",
+        "What is supervised learning?",
+        "What is unsupervised learning?",
+        "What is reinforcement learning?",
+        "Applications of Machine Learning",
+        "Give examples of Machine Learning",
+        "Difference between AI and Machine Learning",
+        "Why do we use Machine Learning?",
+        "Explain ML algorithms",
+        "What is Logistic Regression in ML?",
+        "How do ML models train on data?",
+        "What is classification and regression in ML?",
+        "Machine Learning overview",
+        "Tell me how Machine Learning learns patterns"
+      ],
+      "responses": [
+        "Machine Learning is a subset of AI that allows computers to learn patterns from data and make predictions.",
+        "Machine Learning (ML) enables software to improve its performance automatically from experience without being explicitly programmed for every rule. Its three main paradigms are Supervised Learning, Unsupervised Learning, and Reinforcement Learning."
+      ]
+    },
+    {
+      "tag": "deep_learning",
+      "category": "AI & Technical",
+      "patterns": [
+        "What is Deep Learning?",
+        "What is DL?",
+        "Define Deep Learning",
+        "Explain Deep Learning",
+        "Tell me about Deep Learning",
+        "How do neural networks work?",
+        "What is an artificial neural network?",
+        "Difference between Machine Learning and Deep Learning",
+        "What is CNN and RNN in deep learning?",
+        "What is a neural network?",
+        "Applications of Deep Learning",
+        "Explain deep neural networks",
+        "Why is Deep Learning powerful?",
+        "What are transformers in deep learning?",
+        "Deep learning examples",
+        "How many layers are in deep learning?",
+        "Explain backpropagation in neural networks",
+        "What is computer vision in deep learning?",
+        "Deep learning vs machine learning",
+        "Uses of artificial neural networks"
+      ],
+      "responses": [
+        "Deep Learning is a specialized subfield of Machine Learning inspired by the structure of the human brain, using multi-layered Artificial Neural Networks to learn complex representations from large datasets.",
+        "Deep Learning powers breakthroughs in computer vision (CNNs), sequential modeling (RNNs/LSTMs), and modern language models (Transformers) by automatically extracting hierarchical features from raw data."
+      ]
+    },
+    {
+      "tag": "nlp",
+      "category": "AI & Technical",
+      "patterns": [
+        "What is NLP?",
+        "What is Natural Language Processing?",
+        "Define Natural Language Processing",
+        "Explain NLP",
+        "Tell me about NLP",
+        "How does NLP work?",
+        "What is tokenization in NLP?",
+        "What is TF-IDF in NLP?",
+        "Explain text preprocessing in NLP",
+        "Applications of Natural Language Processing",
+        "What is sentiment analysis in NLP?",
+        "How do chatbots understand human language?",
+        "What is stemming and lemmatization in NLP?",
+        "Explain stopword removal in NLP",
+        "Examples of NLP",
+        "How does Natural Language Processing analyze text?",
+        "Explain intent classification in NLP",
+        "What is bag of words and TF-IDF?",
+        "NLP techniques for chatbots",
+        "Why is NLP important in AI?"
+      ],
+      "responses": [
+        "Natural Language Processing is a field of AI that helps computers understand and process human language.",
+        "Natural Language Processing (NLP) combines computational linguistics and machine learning techniques—such as tokenization, stopword removal, lemmatization, and TF-IDF vectorization—so machines can interpret, classify, and generate human text and speech."
+      ]
+    },
+    {
+      "tag": "python_programming",
+      "category": "AI & Technical",
+      "patterns": [
+        "What is Python?",
+        "Tell me about Python programming",
+        "Why is Python used for AI and ML?",
+        "Explain Python language",
+        "Features of Python programming",
+        "Popular Python libraries for Machine Learning",
+        "What is Scikit-learn in Python?",
+        "What are Pandas and NumPy in Python?",
+        "What is NLTK in Python?",
+        "How to learn Python programming?",
+        "Advantages of Python programming",
+        "Is Python good for beginners?",
+        "Python web frameworks Flask and FastAPI",
+        "Explain Python for data science",
+        "Python applications in real world",
+        "Why do developers prefer Python?",
+        "Python data structures list tuple dictionary",
+        "How is Python used in backend development?",
+        "Tell me about Python libraries",
+        "Why is Python popular in AIML?"
+      ],
+      "responses": [
+        "Python is a high-level, interpreted programming language known for its clean syntax and readability. It is the primary language for AI and Machine Learning thanks to libraries like Scikit-learn, Pandas, NumPy, NLTK, PyTorch, and TensorFlow.",
+        "Python makes rapid AI/ML prototyping effortless: NumPy and Pandas handle numerical arrays and tabular datasets, NLTK processes text, Scikit-learn trains classical ML models like Logistic Regression, and FastAPI or Flask serves predictions via REST APIs."
+      ]
+    },
+    {
+      "tag": "college_admission",
+      "category": "Academic & College",
+      "patterns": [
+        "How can I get admission?",
+        "Tell me about college admission",
+        "What is the admission process?",
+        "How to apply for B.Tech admission?",
+        "Eligibility criteria for B.Tech CSE AIML admission",
+        "When do college admissions open?",
+        "What entrance exams are required for admission?",
+        "Admission requirements and documents needed",
+        "How do I apply to the college?",
+        "Is JEE Main required for admission?",
+        "What is the minimum percentage for admission?",
+        "Can I apply online for admission?",
+        "Admission counseling details",
+        "Tell me the admission procedure",
+        "How to enroll in B.Tech engineering?",
+        "Documents required during admission",
+        "Last date for college admission",
+        "Seat allotment and admission steps",
+        "Direct admission vs entrance admission",
+        "How to get into CSE AIML branch?"
+      ],
+      "responses": [
+        "B.Tech admissions are granted based on qualifying entrance exam scores (such as JEE Main or state CET counseling) and 10+2 PCM merit with a minimum aggregate of 50–60% (as per university norms). Applicants submit their online application, entrance rank card, and academic transcripts during counseling.",
+        "To apply for college admission: 1) Register on the official admissions portal, 2) Upload 10th/12th mark sheets and entrance exam scorecard, 3) Participate in seat allotment counseling, and 4) Complete document verification and fee submission."
+      ]
+    },
+    {
+      "tag": "courses",
+      "category": "Academic & College",
+      "patterns": [
+        "What courses are offered?",
+        "Tell me about available courses",
+        "Which branches are available in B.Tech?",
+        "What subjects are in B.Tech CSE AIML?",
+        "Tell me about the AI and ML course syllabus",
+        "What programs does the college offer?",
+        "Course duration for B.Tech degree",
+        "What specializations are available?",
+        "Explain the CSE AIML curriculum",
+        "Do you offer M.Tech or MCA courses?",
+        "List the engineering departments and courses",
+        "What are the core subjects in AIML course?",
+        "Tell me about undergraduate degree programs",
+        "Details about Computer Science courses",
+        "How many semesters are in B.Tech course?",
+        "What labs are included in AIML curriculum?",
+        "Are electives offered in B.Tech courses?",
+        "Tell me about engineering branches",
+        "Syllabus for Computer Science and Engineering",
+        "What degree courses can I study here?"
+      ],
+      "responses": [
+        "The college offers 4-year B.Tech programs across Computer Science & Engineering (CSE), CSE with Specialization in AI & Machine Learning (AIML), Data Science, Electronics & Communication, and Mechanical Engineering, alongside postgraduate M.Tech and MCA programs.",
+        "The B.Tech CSE (AIML) curriculum spans 8 semesters covering Data Structures, Algorithms, Linear Algebra, Probability & Statistics, Python Programming, Database Management, Machine Learning, Deep Learning, Natural Language Processing, and Computer Vision."
+      ]
+    },
+    {
+      "tag": "examination",
+      "category": "Academic & College",
+      "patterns": [
+        "When are the exams?",
+        "Tell me about examination rules",
+        "What is the exam pattern?",
+        "How are semester exam marks calculated?",
+        "Internal vs external examination marks",
+        "What is the passing criteria in exams?",
+        "How to check exam timetable?",
+        "Tell me about mid-semester and end-semester exams",
+        "What is the minimum attendance for exams?",
+        "How do I download my exam admit card?",
+        "Semester examination schedule",
+        "Are there practical and viva exams?",
+        "What happens if I miss an exam?",
+        "Grading system and CGPA calculation in exams",
+        "Re-evaluation and backlog exam rules",
+        "How many internal tests per semester?",
+        "Exam hall guidelines for students",
+        "When are semester exam results declared?",
+        "Tell me about university theory and lab exams",
+        "What is the weightage of sessional exams?"
+      ],
+      "responses": [
+        "Each semester includes Continuous Internal Assessment (mid-semester tests, assignments, lab evaluations, and project viva) plus an End-Semester University Examination. Students typically require at least 75% attendance to appear in final exams.",
+        "Assessment follows a credit-based SGPA/CGPA grading system combining internal sessional marks (typically 30–40%) and external theory/practical examinations (60–70%). Admit cards and timetables are published on the student portal two weeks before exams."
+      ]
+    },
+    {
+      "tag": "fees",
+      "category": "Academic & College",
+      "patterns": [
+        "What is the fee structure?",
+        "Tell me about college fees",
+        "How much is the B.Tech tuition fee?",
+        "Annual fees for CSE AIML",
+        "Are scholarships and fee waivers available?",
+        "Can I pay college fees in installments?",
+        "What are the hostel and mess fees?",
+        "How much does the B.Tech course cost?",
+        "Payment modes for college fees",
+        "Is there an education loan facility for fees?",
+        "Semester fee payment details",
+        "Tell me about tuition and examination fees",
+        "Fee concession for merit students",
+        "Total fees for 4 years B.Tech",
+        "How to pay semester tuition fees online?",
+        "Is caution deposit refundable in fees?",
+        "Scholarship eligibility for fee reduction",
+        "Breakup of academic and hostel fees",
+        "Late fee penalty rules",
+        "What is the per year fee?"
+      ],
+      "responses": [
+        "The annual B.Tech tuition fee varies by program and institutional category, typically ranging from INR 95,000 to INR 1,45,000 per year, with optional hostel, transport, and university examination charges billed separately per semester.",
+        "Students can pay fees semester-wise via online net banking, UPI, or demand draft. Merit-cum-means scholarships, government post-matric schemes, and bank education loan documentation support are available through the accounts office."
+      ]
+    },
+    {
+      "tag": "placements",
+      "category": "Academic & College",
+      "patterns": [
+        "How are the college placements?",
+        "Tell me about campus placements",
+        "Which companies visit for campus recruitment?",
+        "What is the average placement package?",
+        "Highest placement package in CSE AIML",
+        "Does the college provide internships and placements?",
+        "Tell me about Training and Placement cell",
+        "Placement statistics and track record",
+        "What job roles do AIML graduates get in placements?",
+        "How does the placement cell prepare students?",
+        "Are there mock interviews and coding placement tests?",
+        "Placement percentage of the college",
+        "Top recruiters for campus placements",
+        "Career and job opportunities after B.Tech AIML",
+        "When do campus placement drives start?",
+        "Do AI and ML startups hire from campus?",
+        "Pre-placement offers and internship support",
+        "Resume building and placement training",
+        "Average salary offered during placements",
+        "Placement assistance for final year students"
+      ],
+      "responses": [
+        "The Training & Placement (T&P) Cell conducts technical bootcamps, DSA coding practice, aptitude workshops, and mock interviews starting from the 5th semester. Leading IT, product, and analytics firms visit campus for Software Engineer, ML Engineer, Data Analyst, and Cloud roles.",
+        "Graduates in CSE (AIML) secure campus placements and paid summer internships across software development, data science, and AI engineering tracks, supported by dedicated industry partnerships and pre-placement training."
+      ]
+    },
+    {
+      "tag": "contact",
+      "category": "Academic & College",
+      "patterns": [
+        "How can I contact the college?",
+        "Give me contact information",
+        "What is the college phone number?",
+        "What is the college email address?",
+        "Where is the campus address located?",
+        "College office contact timings",
+        "Who do I contact for admission help?",
+        "Admissions helpline phone number",
+        "How to reach the department contact office?",
+        "Official website and contact details",
+        "Student support contact email",
+        "Location and address of the institution",
+        "Official college contact email",
+        "Helpdesk contact information",
+        "Where can I call the college office?",
+        "Contact number for administrative desk",
+        "How to email the college helpdesk?",
+        "Campus location map and address",
+        "Reception phone number and contact hours",
+        "Tell me how to contact the campus"
+      ],
+      "responses": [
+        "You can reach the Academic & Admissions Helpdesk via email at admissions@aiml-campus.edu, by telephone at +91-11-4050-8200 (Monday to Saturday, 9:00 AM – 5:00 PM), or visit Block A, Administrative Wing on campus.",
+        "For department queries, placement coordination, or student support, contact info@aiml-campus.edu or call the main reception desk during working hours (9:00 AM – 5:00 PM)."
+      ]
+    },
+    {
+      "tag": "thanks",
+      "category": "Conversational",
+      "patterns": [
+        "Thank you",
+        "Thanks",
+        "Thanks a lot",
+        "Thank you so much",
+        "That was helpful, thank you",
+        "Appreciate it, thanks",
+        "Many thanks",
+        "Thanks for the help",
+        "Thank you chatbot",
+        "Awesome, thanks!",
+        "Great, thank you",
+        "Cheers, thanks",
+        "Much appreciated",
+        "You helped me a lot, thanks",
+        "Thanks for explaining",
+        "Thank you very much",
+        "Thanks for the information",
+        "I appreciate your help",
+        "Thank you so much assistant",
+        "Thanks buddy"
+      ],
+      "responses": [
+        "You're welcome! Feel free to ask me anything.",
+        "Glad I could help! Let me know if you have more questions on AI, Machine Learning, or college details.",
+        "Anytime! I'm always here to assist you."
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "category": "Conversational",
+      "patterns": [
+        "Bye",
+        "Goodbye",
+        "See you later",
+        "See you soon",
+        "Catch you later",
+        "Talk to you later",
+        "I am leaving now, bye",
+        "Exit chat",
+        "Quit chat",
+        "Have a nice day",
+        "Good night",
+        "Bye bye",
+        "Take care, goodbye",
+        "Signing off",
+        "See you next time",
+        "Bye chatbot",
+        "Goodbye assistant",
+        "Talk later, bye",
+        "Closing the chat now",
+        "Farewell"
+      ],
+      "responses": [
+        "Goodbye! Have a productive day ahead and best of luck with your studies.",
+        "See you later! Feel free to return whenever you want to explore AI and Machine Learning.",
+        "Take care! Wishing you success in your B.Tech CSE (AIML) journey."
+      ]
+    }
+  ]
+}
